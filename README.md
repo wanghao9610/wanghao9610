@@ -17,6 +17,7 @@ I'm **[Hao Wang (王豪)](https://wanghao9610.github.io/)**, a Ph.D. candidate a
 
 ## Hobby Projects
 
+- Minimal-core, plugin-based Python agent runtime for CLI, Web UI, MCP, and SDK: [AgeRT](https://github.com/wanghao9610/AgeRT)
 - 🔥 Systematic Toolchain for Organizing Research over Years (Harness, WIP): [STORY](https://github.com/wanghao9610/STORY)
 - 🔥 Systematic Toolchain for Authoring, Guiding, and Editing (Harness, WIP): [STAGE](https://github.com/wanghao9610/STAGE)
 - 🔥 Systematic Toolchain for AI Research (Harness, WIP): [STAR](https://github.com/wanghao9610/STAR)
