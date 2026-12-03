@@ -10,7 +10,7 @@ I'm **[Hao Wang (王豪)](https://wanghao9610.github.io/)**, a Ph.D. candidate a
 
 ## Research Projects
 
-- Minimal-core, plugin-based Python agent runtime: [AgeRT](https://github.com/wanghao9610/AgeRT)
+- ✨ Minimal-core, plugin-based Python agent runtime: [AgeRT](https://github.com/wanghao9610/AgeRT)
 - 🔥 Any segmentation in images and videos: [X2SAM](https://github.com/wanghao9610/X2SAM)
 - 🔥 From segment anything to any segmentation: [X-SAM](https://github.com/wanghao9610/X-SAM)
 - Unified open-vocabulary detection: [OV-DINO](https://github.com/wanghao9610/OV-DINO)
@@ -18,10 +18,10 @@ I'm **[Hao Wang (王豪)](https://wanghao9610.github.io/)**, a Ph.D. candidate a
 
 ## Hobby Projects
 
-- One statusline studio for every terminal coding agent: [xstatusline](https://github.com/wanghao9610/xstatusline/tree/main)
-- 🔥 Systematic Toolchain for Organizing Research over Years (Harness, WIP): [STORY](https://github.com/wanghao9610/STORY)
-- 🔥 Systematic Toolchain for Authoring, Guiding, and Editing (Harness, WIP): [STAGE](https://github.com/wanghao9610/STAGE)
+- ✨ One statusline studio for every terminal coding agent: [xstatusline](https://github.com/wanghao9610/xstatusline/tree/main)
 - 🔥 Systematic Toolchain for AI Research (Harness, WIP): [STAR](https://github.com/wanghao9610/STAR)
+- 🔥 Systematic Toolchain for Authoring, Guiding, and Editing (Harness, WIP): [STAGE](https://github.com/wanghao9610/STAGE)
+- 🔥 Systematic Toolchain for Organizing Research over Years (Harness, WIP): [STORY](https://github.com/wanghao9610/STORY)
 - Oh My DeepSeek Harness Plugins: [omdsh-plugins](https://omdsh-plugins.github.io/)
 - Template paper for arXiv or any conference: [arXivTeX](https://github.com/wanghao9610/arXivTeX)
 - Ascend NPU Toolkits: [npu-burn](https://github.com/wanghao9610/npu-burn) and [npustat](https://github.com/wanghao9610/npustat).
